@@ -51,3 +51,11 @@ The dashboard includes:
 
 ## Project Goal
 The main goal of this project is to practice data cleaning, data analysis, and building interactive dashboards to support business decisions.
+
+## Business Recommendations
+
+1. **Focus on the UK Market:** The United Kingdom generates the highest revenue. The business should maintain its strong presence in this market and explore opportunities to increase sales.
+
+2. **Improve Product Performance:** DOTCOM POSTAGE is the top product by revenue. The business should analyze its sales performance and customer demand to identify opportunities for improvement in other products.
+
+3. **Prepare for Peak Sales Periods:** November 2011 recorded the highest monthly revenue. The business should prepare inventory and marketing campaigns before expected peak sales periods.
